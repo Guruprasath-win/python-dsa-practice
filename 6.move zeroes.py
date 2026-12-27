@@ -1,0 +1,13 @@
+
+n = int(input())
+arr = list(map(int, input().split()))
+
+left = 0
+
+for i in range(n):
+    if arr[i]!=0:
+        arr[left],arr[i]=arr[i],arr[left]
+        left+=1
+print(*arr)        
+
+
